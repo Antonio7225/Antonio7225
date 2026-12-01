@@ -38,5 +38,5 @@ Desarrollador enfocado en construir software sólido y explorar la intersección
 | :--- | :--- | :--- |
 | **🃏 Voidforge Tactics** | Juego táctico de invocación con cartas por turnos con mazos divididos en cuatro eras históricas y combate sobre tablero de cuadrícula. | [Ver repo](https://github.com/Antonio7225/voidforge-tactics) |
 | **🏰 Fortaleza de Leyendas** | Juego de estrategia y gestión social sobre encontrar al impostor y sobrevivir un tiempo dado. | [Ver repo](https://github.com/Antonio7225/fortaleza-de-leyendas) |
-| **📱 Wahacopilot** | Aplicación Android 100 % offline para la guía y ayuda de partidas de *Warhammer 40K*, con constructor de ejércitos, gestión de estratagemas y reglas base del juego. | [Ver repo](https://github.com/Antonio7225/wahacopilot) |
+| **📱 Wahacopilot** | Aplicación Android 100 % offline para la guía y ayuda de partidas de *Warhammer 40K*, con constructor de ejércitos, gestión de estratagemas y reglas base del juego. | [Ver repo](https://github.com/Antonio7225/Wahacopilot) |
 | **⚔️ Labyrinth RPG** | RPG de exploración de mazmorras por turnos inspirado en *D&D*, con generación aleatoria de laberintos por capas. | [Ver repo](https://github.com/Antonio7225/labyrinth-rpg) |
